@@ -1,0 +1,1 @@
+// `var` Keyword (Not Recommended)
