@@ -1,7 +1,7 @@
 // Symbol
 
 // What
-// - In JavaScript, symbols are unique and immutable primitive values that represent unique tokens.
+// - In TypeScript, symbols are unique and immutable primitive values that represent unique tokens.
 
 // Why
 // - Symbols are used to create unique identifiers, which can be used as property keys for object properties. They help prevent naming collisions and enable the creation of private object members.
@@ -44,7 +44,13 @@ console.log(car[carId]);
 // Log the car object
 console.log(car);
 
-// - The symbol property will not show up in a normal object log (it’s non-enumerable).
+// Q. Why you see Symbol(Blacklist No.1) instead of "carId"?
+// - When you use a symbol as a property key, the object stores the SYMBOL VALUE itself, not the variable name
+// - The variable name (carId) is just a reference in your code to access the symbol
+// - When displayed, it shows Symbol(description) where "description" is the string you passed to Symbol()
+// - The object doesn't know or care about your variable name - it only knows about the symbol value
+
+// - The symbol property will not show up in a normal object log (it's non-enumerable).
 // - To see symbol properties, use Object.getOwnPropertySymbols(car).
 // - If you run the in browser you wan't able to see the key which is created using the symbol. But if you run it using the nodejs you and clearly see the hidden key which are created using the symbol.
 
