@@ -13,11 +13,11 @@
 // Example
 
 // Initialized later
-let name: string;
-name = "value1";
+let variable1: string;
+variable1 = "value1";
 
 // Re-assigned
-name = "value2";
+variable1 = "value2";
 
 // Redeclared in same scope
 // let name: string = "another value";
